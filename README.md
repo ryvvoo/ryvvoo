@@ -16,6 +16,7 @@ Here are some ideas to get you started:
 ### Hi there 👋
 
 <p align="left">
+  <img src="https://readme-typing-svg.demolab.com?lines=Hi+there+👋;Welcome+to+my+profile" />
   <img src="https://github-readme-stats.vercel.app/api?username=ryvvoo&show_icons=true&hide_border=true" height="150" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ryvvoo&hide_border=true" />
 </p>
