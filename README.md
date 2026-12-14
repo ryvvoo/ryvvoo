@@ -27,26 +27,6 @@ Network · IT Infrastructure
 
 통신 시스템 분석과 네트워크 기술을 기반으로 IT 인프라 역량을 쌓고 있습니다.
 
-## Tech Stack
-
-#### Network & Infrastructure
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-#### Programming & Analysis
-
-![MATLAB](https://img.shields.io/badge/MATLAB-E76F00?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-#### Web Development
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-
 ## Projects
 
 ### 01. Enterprise Network Lab
