@@ -17,5 +17,5 @@ Here are some ideas to get you started:
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=ryvvoo&show_icons=true&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryvvoo&layout=compact&hide_border=true" height="150" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ryvvoo&hide_border=true" />
 </p>
