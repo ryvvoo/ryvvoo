@@ -16,7 +16,11 @@ Here are some ideas to get you started:
 ### Hi there 👋
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?lines=Hi+there+👋;Welcome+to+my+profile" />
-  <img src="https://github-readme-stats.vercel.app/api?username=ryvvoo&show_icons=true&hide_border=true" height="150" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ryvvoo&hide_border=true" />
+
+  | Enterprise Network Lab |
+  | :--- |
+  | Cisco Packet Tracer 기반 기업 네트워크 설계 및 구성 실습 |
+  | VLSM · VLAN · Trunk · Inter-VLAN Routing · DHCP · OSPF |
+  | [View Project](https://github.com/ryvvoo/lab-enterprise-network) |
+  ![Skills](https://skillicons.dev/icons?i=linux,aws,python,git,github,react,matlab,mysql)
 </p>
